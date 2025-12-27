@@ -1,0 +1,23 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: mcp-clients
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+
+  mcp:
+    clients:
+      name: mcp-clients
+      version: 0.0.1-SNAPSHOT
+      toolcallback:
+        enabled: true
+      streamable-http:
+        connections:
+          mcplearning:
+            url: http://localhost:8080/mcp
+
+
